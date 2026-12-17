@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hi, I'm Amani 👋
 
-<!--
-**amanichehimi/amanichehimi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Biostatistician based in Boston, Massachusetts with an M.S. in Biostatistics (UMass Amherst) and a B.S. in Biology. I turn complex, messy data into reliable answers, using statistical modeling, machine learning and reproducible code to solve problems in health and science.
 
-Here are some ideas to get you started:
+## 🔬 Research interests
+- Pharmacoepidemiology: drug safety and effectiveness using real world data
+- Perinatal and prenatal health outcomes
+- Biomedical data science and applied statistics
+- Epidemiology and analysis of public health surveillance data
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📈 Data science & modeling
+- Statistical modeling: GLMs, time series and seasonality models, survival analysis (Cox regression, Kaplan-Meier)
+- Machine learning: LASSO, Random Forest, model validation and performance assessment
+- High-throughput genomic data: SNP association testing, multiple comparison correction
+- Large scale computing on UNIX/Linux and HPC clusters
+
+## 🌱 Currently exploring
+- Perinatal pharmacoepidemiology methods
+- Single-cell RNA-seq
+- spatial transcriptomics
+
+## 🛠️ Tools
+R · Python · SAS · SQL · UNIX/Linux · HPC clusters · Git · REDCap · Epic
+
+## 📫 Contact
+- Email: amani.chehimi.research@gmail.com
+- LinkedIn: linkedin.com/in/amanichehimi
