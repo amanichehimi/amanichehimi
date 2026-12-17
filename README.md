@@ -1,4 +1,4 @@
-# Hi, I'm Amani 👋
+## Hi, I'm Amani 👋
 
 Biostatistician based in Boston, Massachusetts with an M.S. in Biostatistics (UMass Amherst) and a B.S. in Biology. I turn complex, messy data into reliable answers, using statistical modeling, machine learning and reproducible code to solve problems in health and science.
 
